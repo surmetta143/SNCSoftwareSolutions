@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Available Courses</h1>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/services">Services</a>
+        </nav>
+    </header>
+    <div class="container">
+        {% for course in courses %}
+            <div class="card">
+                <h3>{{ course.name }}</h3>
+                <p>Price: ₹{{ course.price }}</p>
+                <a class="button" href="/register/{{ course.id }}">Enroll Now</a>
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

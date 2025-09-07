@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Thank You, {{ name }}!</h1>
+    </header>
+    <div class="container">
+        <p>You have successfully registered for <strong>{{ course.name }}</strong>.</p>
+        <p>Course Price: ₹{{ course.price }}</p>
+        <h3>Make Payment</h3>
+        <p>PhonePe / GPay Number: <strong>{{ payment.phone_number }}</strong></p>
+        <p>Or Pay via UPI ID: <strong>{{ payment.upi_id }}</strong></p>
+        <p>Or scan the QR code below:</p>
+        <img src="{{ payment.Name }}" alt="QR Code" width="200">
+    </div>
+</body>
+</html>
